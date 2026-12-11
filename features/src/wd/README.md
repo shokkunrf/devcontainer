@@ -1,13 +1,15 @@
 # wd
 
-Installs [wd](https://github.com/shokkunrf/wd) via the official installer, a CLI tool for managing git worktrees with devcontainer support.
+Installs the [wd](https://github.com/shokkunrf/wd) v2 that runs inside wd workspace containers, and puts `/usr/local/wd` first in `PATH`, so `gh` goes through wd. wd generates this configuration for its workspaces.
 
 ## Usage
 
 ```json
 {
   "features": {
-    "ghcr.io/shokkunrf/devcontainer-features/wd": {}
+    "ghcr.io/shokkunrf/devcontainer-features/wd:2": {
+      "version": "v2.0.0"
+    }
   }
 }
 ```
@@ -16,24 +18,13 @@ Installs [wd](https://github.com/shokkunrf/wd) via the official installer, a CLI
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `version` | string | `"latest"` | Version of wd to install (e.g., `v1.1.1`). Use `latest` for the most recent release. |
+| `version` | string | `"latest"` | A wd Release tag of v2 or later (e.g., `v2.0.0`), or `latest` when the latest Release is v2 or later. |
 
 ## Requirements
 
-- `curl` or `wget`
-- `git`
+- Linux x86_64
+- `curl` or `wget`, and CA certificates
 
-## Examples
+## wd v1
 
-Install a specific version:
-
-```json
-{
-  "features": {
-    "ghcr.io/devcontainers/features/git": {},
-    "ghcr.io/shokkunrf/devcontainer-features/wd": {
-      "version": "v1.1.1"
-    }
-  }
-}
-```
+1.x installs wd v1 as a CLI to run in the container. Keep `:1` for that.

@@ -1,15 +1,18 @@
 {
   "id": "wd",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "wd",
   "documentationURL": "https://github.com/shokkunrf/devcontainer/blob/develop/features/src/wd/README.md",
-  "description": "Installs wd, a git worktree management tool",
+  "description": "Installs the wd that runs inside wd workspace containers",
   "options": {
     "version": {
       "type": "string",
       "default": "latest",
-      "description": "Version of wd to install (e.g., 'v1.1.1'). Use 'latest' for the most recent release."
+      "description": "A wd Release tag of v2 or later (e.g., 'v2.0.0'), or 'latest' when the latest Release is v2 or later."
     }
+  },
+  "containerEnv": {
+    "PATH": "/usr/local/wd:${PATH}"
   },
   "installsAfter": ["ghcr.io/devcontainers/features/common-utils"]
 }
