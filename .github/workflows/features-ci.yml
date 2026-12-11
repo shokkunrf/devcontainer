@@ -38,6 +38,8 @@ jobs:
         run: npm install -g @devcontainers/cli
 
       - name: Test feature
+        # wd v2 is released for Linux x86_64 only
+        if: matrix.feature != 'wd' || matrix.arch != 'arm64'
         working-directory: features
         run: |
           devcontainer features test \

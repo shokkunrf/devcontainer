@@ -3,14 +3,16 @@
     "image": "debian:trixie",
     "features": {
       "ghcr.io/devcontainers/features/common-utils": {},
-      "wd": {}
+      "wd": {
+        "version": "v2.0.0-rc.1"
+      }
     }
   },
   "devcontainer-base-debian": {
     "image": "mcr.microsoft.com/devcontainers/base:debian",
     "features": {
       "wd": {
-        "version": "v1.1.1"
+        "version": "v2.0.0-rc.1"
       }
     },
     "remoteUser": "vscode"
@@ -18,14 +20,18 @@
   "devcontainer-base-alpine": {
     "image": "mcr.microsoft.com/devcontainers/base:alpine",
     "features": {
-      "wd": {}
+      "wd": {
+        "version": "v2.0.0-rc.1"
+      }
     },
     "remoteUser": "vscode"
   },
   "shokkunrf-base": {
     "image": "ghcr.io/shokkunrf/devcontainer-images/base:latest",
     "features": {
-      "wd": {}
+      "wd": {
+        "version": "v2.0.0-rc.1"
+      }
     },
     "remoteUser": "developer"
   }
