@@ -20,7 +20,7 @@
     "ghcr.io/shokkunrf/devcontainer-features/node-packages:1.0.1": {
       "packages": "prettier"
     },
-    "ghcr.io/shokkunrf/devcontainer-features/wd:1.0.0": {}
+    "ghcr.io/shokkunrf/devcontainer-features/wd:2.0.0": {}
   },
   "customizations": {
     "vscode": {

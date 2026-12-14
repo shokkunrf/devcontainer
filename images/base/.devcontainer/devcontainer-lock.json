@@ -25,10 +25,10 @@
       "resolved": "ghcr.io/shokkunrf/devcontainer-features/node-packages@sha256:e742da38f8baf152cb7396e4053b193ec33312c78172ce4578ab05d35ef371d3",
       "integrity": "sha256:e742da38f8baf152cb7396e4053b193ec33312c78172ce4578ab05d35ef371d3"
     },
-    "ghcr.io/shokkunrf/devcontainer-features/wd:1.0.0": {
-      "version": "1.0.0",
-      "resolved": "ghcr.io/shokkunrf/devcontainer-features/wd@sha256:01813862023c7cfda8ec92ed131d2a6bca4c114bbe0ab1a6a3d24fdbaf49651a",
-      "integrity": "sha256:01813862023c7cfda8ec92ed131d2a6bca4c114bbe0ab1a6a3d24fdbaf49651a"
+    "ghcr.io/shokkunrf/devcontainer-features/wd:2.0.0": {
+      "version": "2.0.0",
+      "resolved": "ghcr.io/shokkunrf/devcontainer-features/wd@sha256:c8d97a766452e56d751f3d170d9293f6437c5961186984d59f2d43287d32bc2a",
+      "integrity": "sha256:c8d97a766452e56d751f3d170d9293f6437c5961186984d59f2d43287d32bc2a"
     }
   }
 }
