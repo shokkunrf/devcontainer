@@ -1,0 +1,16 @@
+{
+  "id": "codex",
+  "version": "1.0.0",
+  "name": "Codex CLI",
+  "documentationURL": "https://github.com/shokkunrf/devcontainer/blob/develop/features/src/codex/README.md",
+  "description": "Installs OpenAI Codex CLI from the package in its GitHub Release",
+  "options": {
+    "version": {
+      "type": "string",
+      "proposals": ["latest"],
+      "default": "latest",
+      "description": "Codex version to install, such as 0.177.4, or latest"
+    }
+  },
+  "installsAfter": ["ghcr.io/devcontainers/features/common-utils"]
+}
