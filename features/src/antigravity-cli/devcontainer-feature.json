@@ -1,0 +1,9 @@
+{
+  "id": "antigravity-cli",
+  "version": "1.0.0",
+  "name": "Antigravity CLI",
+  "documentationURL": "https://github.com/shokkunrf/devcontainer/blob/develop/features/src/antigravity-cli/README.md",
+  "description": "Installs Google Antigravity CLI (agy) via the official installer",
+  "options": {},
+  "installsAfter": ["ghcr.io/devcontainers/features/common-utils"]
+}
