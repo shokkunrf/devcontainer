@@ -21,7 +21,6 @@ Base devcontainer image with common tools.
 | prettier | [prettier](https://www.npmjs.com/package/prettier) |
 | prettier-plugin-minimal-diff | [shokkunrf/prettier-plugins](https://github.com/shokkunrf/prettier-plugins/tree/develop/plugins/minimal-diff) |
 | tmux | Debian apt |
-| wd | [wd](https://github.com/shokkunrf/wd) |
 
 ## Default Prettier Configuration
 
