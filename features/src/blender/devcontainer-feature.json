@@ -1,0 +1,16 @@
+{
+  "id": "blender",
+  "version": "1.0.0",
+  "name": "Blender",
+  "documentationURL": "https://github.com/shokkunrf/devcontainer/blob/develop/features/src/blender/README.md",
+  "description": "Installs Blender from the official Linux tarball",
+  "options": {
+    "version": {
+      "type": "string",
+      "proposals": ["latest"],
+      "default": "latest",
+      "description": "Blender version to install, such as 5.3.1, or latest"
+    }
+  },
+  "installsAfter": ["ghcr.io/devcontainers/features/common-utils"]
+}
